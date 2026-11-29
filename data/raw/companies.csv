@@ -1,0 +1,11 @@
+company_id,company_name,industry,revenue,country,created_date
+1001,ABC Capital,Finance,50000,Philippines,2026-01-15
+1002,XYZ Holdings,Investment,75000,Singapore,2026-02-10
+1003,abc capital,finance,50000,Philippines,2026-01-15
+1004,Global Partners,Finance,-2000,Australia,2026-03-12
+1005,Summit Group,investment,90000,United Kingdom,2026-04-20
+1006,Vertex Solutions,Technology,,United States,2026-05-05
+1007,Prime Holdings,FINANCE,120000,Singapore,2026-06-18
+1008,,Healthcare,45000,Philippines,2026-07-22
+1009,Ocean Capital,Investment,invalid,Australia,2026-08-11
+1010,Northstar Group,Technology,85000,United States,2026-09-15
